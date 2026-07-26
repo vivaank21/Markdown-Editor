@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "FGM/JRr/lRE=",
+  "success": true,
+  "projectFilePath": "D:\\zip\\C#\\MarkdownPreviewer\\MarkdownPreviewer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\DELL\\.nuget\\packages\\markdig\\1.3.2\\markdig.1.3.2.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.3\\microsoft.extensions.logging.abstractions.8.0.3.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.web.webview2\\1.0.4078.44\\microsoft.web.webview2.1.0.4078.44.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\pdfsharp-gdi\\6.2.4\\pdfsharp-gdi.6.2.4.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\pdfsharp-migradoc-gdi\\6.2.4\\pdfsharp-migradoc-gdi.6.2.4.nupkg.sha512"
+  ],
+  "logs": []
+}
